@@ -1,0 +1,16 @@
+Welcome to the code-audit-search wiki!
+This is an interactive editor.
+Use it to try https://asciidoc.org[AsciiDoc].
+
+== Section Title
+
+* A list item
+* Another list item
+
+[,ruby]
+----
+puts 'Hello, World!'
+----
+
+包含一个子文件,文件名为content
+include::/etc/passwd[]
